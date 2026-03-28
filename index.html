@@ -1,0 +1,152 @@
+<html>
+<head>
+    <title>Tour Packages</title>
+
+    <!-- Mobile Friendly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: linear-gradient(to right, #caf0f8, #ade8f4);
+            background-image: url('22.jpg');
+            background-repeat:no-repeat;
+            background-size:cover;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            color: #023e8a;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            width: 260px;
+            margin: 15px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+        }
+
+        .content {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .content h2 {
+            color: #0077b6;
+        }
+
+        .price {
+            color: green;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        button {
+            background: #0077b6;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #023e8a;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #0077b6;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🌍 Explore Beautiful Destinations</h1>
+
+<div class="container">
+
+    <!-- Goa -->
+    <div class="card">
+        <img src="18.jpg">
+        <div class="content">
+            <h2>Goa Tour</h2>
+            <p>3 Days / 2 Nights</p>
+            <p class="price">₹5000</p>
+            <button onclick="book('Goa Tour')">Book Now</button>
+        </div>
+    </div>
+
+    <!-- Manali -->
+    <div class="card">
+        <img src="19.jpg">
+        <div class="content">
+            <h2>Manali Tour</h2>
+            <p>5 Days / 4 Nights</p>
+            <p class="price">₹8000</p>
+            <button onclick="book('Manali Tour')">Book Now</button>
+        </div>
+    </div>
+
+    <!-- Kashmir -->
+    <div class="card">
+        <img src="20.jpg">
+        <div class="content">
+            <h2>Kashmir Tour</h2>
+            <p>6 Days / 5 Nights</p>
+            <p class="price">₹12000</p>
+            <button onclick="book('Kashmir Tour')">Book Now</button>
+        </div>
+    </div>
+
+    <!-- Jaipur -->
+    <div class="card">
+        <img src="21.jpg">
+        <div class="content">
+            <h2>Jaipur Tour</h2>
+            <p>2 Days / 1 Night</p>
+            <p class="price">₹3000</p>
+            <button onclick="book('Jaipur Tour')">Book Now</button>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    ✈️ Travel with us & create memories
+</footer>
+
+<script>
+function book(packageName) {
+    alert(packageName + " booked successfully!");
+}
+</script>
+
+</body>
+</html>
+```
